@@ -1,0 +1,37 @@
+﻿<div class="container">
+  <h1 class="my-4 text-center">MSME Registered Units Dashboard</h1>
+  <p class="lead">Select a State and District to view MSME units registered under UDYAM.</p>
+  <div class="row mb-3">
+    <div class="col-md-6">
+      <label for="stateSelector"><strong>Choose State:</strong></label>
+      <select class="form-control" id="stateSelector"></select>
+    </div>
+    <div class="col-md-6">
+      <label for="districtSelector"><strong>Choose District:</strong></label>
+      <select class="form-control" id="districtSelector"></select>
+    </div>
+  </div>
+  <div id="unitsCard" class="card" style="display:none;">
+    <div class="card-body">
+      <h4 id="unitsTitle"></h4>
+      <div class="table-responsive">
+        <table class="table table-striped" id="unitsTable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Registration Date</th>
+              <th>Pincode</th>
+              <th>Activities</th>
+              <th>Address</th>
+            </tr>
+          </thead>
+          <tbody>
+        
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
